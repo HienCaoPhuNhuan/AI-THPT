@@ -89,3 +89,19 @@ Theo phương án gợi ý tại TH, bảng 9.1–9.4. Tên bài được rút g
 - **Lớp 12 bài 5** (TH tr. 103, HD tr. 299). Trong 2 tiết gợi ý, ảnh ghi 1 tiết cho 12.C3.1 về công cụ thiết kế, huấn luyện và phát triển AI. Kế hoạch đánh giá kèm chỉ báo liên quan 12.C3.2, mã chưa xuất hiện trong ảnh. Có thể bổ sung bảng tên công cụ, công dụng và nhiệm vụ phù hợp để kiểm tra 12.C3.1.
 - **Phạm vi xác nhận**. TH tr. 106–107, bảng 9.5 gợi ý phân công, trong đó Tin học chủ trì và Toán có thể phối hợp ở bài 5 lớp 12. Chưa xác định tổ nào nhận tiết còn lại của từng bài. Không suy ra thiếu tiết từ ảnh đã lọc.
 - **Các ô còn trống** ở cả 8 dòng gồm vị trí và cách tích hợp, tên bài học môn phối hợp, tuần hoặc tiết dự kiến, giáo viên phụ trách. Chưa tự điền hoặc phân công.
+
+
+## Đối chiếu bài tự học với Version 4
+
+Bản 4 là nguồn kiến thức chính. Số mục, bảng, hình và trang bên dưới là vị trí trong bản gốc. Các tình huống, minh hoạ và dữ liệu mô phỏng được biên soạn cho học sinh. Mã và phạm vi đánh giá theo bảng phân công Tin học. Nội dung đọc sâu không bổ sung mã bắt buộc.
+
+|Lớp · Bài|Mục và trang|Tư liệu đối chiếu|Nội dung tự học|
+|---|---|---|---|
+|10 · 4|3.1.3 · tr. 72–76|Bảng 3.8–3.10 · Hình 3.3–3.4|Làm thế nào để AI giúp em tự học?|
+|10 · 7|6.1.1–6.1.2 · tr. 178–185|Bảng 6.2–6.7 · Hình 6.1–6.3|Thiết kế trạm phân loại rác trong sân trường|
+|11 · 5|3.2.3 · tr. 82–85 và 4.2.1 · tr. 107–111|Bảng 3.15–3.17, 4.7–4.8 · Hình 3.7, 4.6–4.7|Biến một nhiệm vụ lớn thành các bước kiểm chứng được|
+|11 · 7|6.2.1 · tr. 193–196|Bảng 6.14–6.15 · Hình 6.7|Thiết kế trợ lí tra cứu nội quy trường|
+|11 · 8|6.2.2 · tr. 196–200|Bảng 6.16–6.18 · Hình 6.8–6.9|Bên trong một lần nhận diện hình ảnh|
+|12 · 4|3.3.1 · tr. 85–87|Bảng 3.18–3.19|Một ý tưởng đáng làm cần vượt qua những câu hỏi nào?|
+|12 · 5|4.3.1 · tr. 122–124|Bảng 4.16–4.17|Chọn công cụ từ nguyên mẫu đến ứng dụng|
+|12 · 6|6.3.1 · tr. 203–205|Bảng 6.21–6.23 · Hình 6.11|Ba cách trả lời cùng một câu hỏi|
