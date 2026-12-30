@@ -1,5 +1,7 @@
 # AI THPT
 
+[Hướng dẫn giáo viên · Sổ tay ứng dụng AI của RMIT và Cục Nhà giáo và Cán bộ quản lý giáo dục](SO-TAY-AI.md) — Tổng hợp 6 chương, cách tổ chức tự ôn, phương án ít thiết bị và minh chứng cho 8 bài.
+
 Ghi chú rà soát ngày 30/12/2026 cho dự án **Tài liệu AI 3 khối**. Đã đối chiếu cấu trúc hai PDF và lập bảng tra cứu theo bài. [Mở sách tương tác](https://hiencaophunhuan.github.io/AI-THPT/) · GitHub Pages Mã nguồn trong [index.html](index.html) trên main, mở trực tiếp bằng trình duyệt. GitHub Pages tự triển khai từ thư mục gốc của main. Phông Inter hỗ trợ tiếng Việt được nhúng trực tiếp trong HTML kèm giấy phép OFL.
 
 ## Phạm vi đã chốt
