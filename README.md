@@ -1,2 +1,65 @@
-# AI-THPT
-AI THPT • Ghi chú nguồn giáo dục trí tuệ nhân tạo lớp 10, 11 và 12
+# AI THPT
+
+Ghi chú rà soát ngày 30/12/2026 cho dự án **Tài liệu AI 3 khối**. Đã đối chiếu cấu trúc hai PDF và lập bảng tra cứu theo bài. Chưa chốt kế hoạch của trường, sản phẩm hay nền tảng triển khai.
+
+## Tra cứu hai nguồn
+
+Số trang tính từ trang đầu của PDF. Hai bản gốc nằm trong dự án ChatGPT. Kho chỉ lưu ghi chú.
+
+- **TH** — *Tài liệu Tập huấn triển khai nội dung Giáo dục AI - cấp THPT.pdf* (308 trang). Tra kiến thức cho giáo viên Tin học ở tr. 46–55, phương án phân phối ở tr. 94–104, hướng dẫn tổ chức ở tr. 105–113 và lồng ghép từ tr. 199.
+- **HD** — *2. AI. [THPT] Version 4.pdf* (334 trang). Tra kiểm soát và pháp luật ở tr. 12–44, đạo đức ở tr. 45–63, ứng dụng và prompt ở tr. 64–91, vận hành ở tr. 92–131, dữ liệu và thuật toán ở tr. 132–175, thiết kế hệ thống ở tr. 176–216. Phương pháp, công cụ và đánh giá ở tr. 217–258, hướng nghiệp ở tr. 259–280. Kế hoạch tham khảo lớp 10, 11, 12 lần lượt bắt đầu tại tr. 281, 288, 295.
+
+## Bảng tra cứu 23 bài
+
+Theo phương án gợi ý tại TH, bảng 9.1–9.4. Tên bài được rút gọn, vị trí tiết tính cộng dồn trong từng lớp. Đã kiểm tra 12 tiết mỗi khối và 42 mã riêng biệt. Khi cần nguyên văn yêu cầu, mở bảng chi tiết theo trang của từng lớp.
+
+### Lớp 10 · TH tr. 96–98 · 16 yêu cầu
+
+| Bài | Tiết | Trọng tâm | Mã yêu cầu cần đạt |
+|---|---|---|---|
+| 1 | 1–2 | Kiểm soát và rủi ro của sản phẩm AI | 10.A1.1, 10.A1.2, 10.A2.1 |
+| 2 | 3 | Luật pháp và đạo đức khi sử dụng, sáng tạo AI | 10.A3.1, 10.B2.1, 10.B3.1 |
+| 3 | 4–5 | Ứng dụng AI ở Việt Nam và trong học tập | 10.C2.1, 10.C2.2, 10.C2.3 |
+| 4 | 6–7 | Thiết kế prompt theo mục tiêu | 10.C3.1, 10.C3.2 |
+| 5 | 8 | Phân biệt tạo sinh, phân loại và dự đoán | 10.C3.3 |
+| 6 | 9 | Chất lượng dữ liệu | 10.C4.1 |
+| 7 | 10–11 | Từ mục tiêu đến cấu trúc hệ thống | 10.D1.1, 10.D2.1 |
+| 8 | 12 | Vấn đề phát sinh và tối ưu hoá | 10.D2.2 |
+
+### Lớp 11 · TH tr. 98–101 · 14 yêu cầu
+
+| Bài | Tiết | Trọng tâm | Mã yêu cầu cần đạt |
+|---|---|---|---|
+| 1 | 1–2 | Quy trình sử dụng và kiểm soát AI | 11.A1.1, 11.A1.2 |
+| 2 | 3–4 | Công bằng và phát triển bền vững | 11.A2.1, 11.A2.2 |
+| 3 | 5 | Quyền dữ liệu và phòng tránh vi phạm | 11.A3.1, 11.B2.1 |
+| 4 | 6 | Thiết kế tính năng hỗ trợ học tập | 11.C2.1, 11.C2.2 |
+| 5 | 7–8 | Prompt nâng cao và công nghệ AI | 11.C3.1, 11.C3.2 |
+| 6 | 9 | Mạng nơ-ron, phân cụm và phân lớp | 11.C5.1, 11.C5.2 |
+| 7 | 10 | Thiết kế tổng thể hệ thống | 11.D1.1 |
+| 8 | 11–12 | Vận hành và liên kết thành phần | 11.D2.1 |
+
+### Lớp 12 · TH tr. 101–104 · 12 yêu cầu
+
+| Bài | Tiết | Trọng tâm | Mã yêu cầu cần đạt |
+|---|---|---|---|
+| 1 | 1–2 | Kiểm soát và trách nhiệm trong vòng đời AI | 12.A1.1, 12.A1.2, 12.A1.3 |
+| 2 | 3–4 | Đạo đức và trách nhiệm công dân | 12.A2.1, 12.A3.1 |
+| 3 | 5 | Rủi ro, quyền và trách nhiệm trong hệ sinh thái AI | 12.B2.1, 12.B3.1 |
+| 4 | 6–7 | Ý tưởng công cụ cho học tập và cuộc sống | 12.C2.1 |
+| 5 | 8–9 | Công cụ phát triển và đánh giá hiệu quả | 12.C3.1, 12.C3.2 |
+| 6 | 10 | Chọn phương án thiết kế và vận hành | 12.D1.1 |
+| 7 | 11–12 | Phân công và hợp tác phát triển sản phẩm | 12.D2.1 |
+
+## Cách dùng khi soạn bài
+
+1. Xác định khối, bài, mã và số tiết theo TH. Dùng HD để giải thích kiến thức và chọn hoạt động. Theo HD tr. 9, cần tách kiến thức nền của giáo viên và nội dung mở rộng (MR) khỏi phần cốt lõi dành cho học sinh.
+2. Chọn minh chứng theo mức độ học sinh cần đạt. Ví dụ đề xuất cho cùng một hệ thống phân loại rác, lớp 10 có thể chỉ ra mẫu gắn nhãn sai, lớp 11 vẽ cách dữ liệu đi qua các thành phần, lớp 12 so sánh hai phương án và giải trình lựa chọn. Đây là ví dụ vận dụng, chưa chốt chủ đề.
+3. Tra kế hoạch minh hoạ trong TH theo cặp **lớp/bài**. Lớp 10 bài 3 ở tr. 116–134, lớp 10 bài 7 ở tr. 135–157, lớp 11 bài 3 ở tr. 158–177 và lớp 12 bài 6 ở tr. 178–198.
+
+## Điểm dễ nhầm
+
+- TH tr. 3 ghi mục 9.2 ở tr. 182 nhưng tiêu đề thực tế ở tr. 199. Dừng ở tr. 182 sẽ bỏ sót phần lớn kế hoạch lớp 12 bài 6.
+- Lớp 12 bài 6 là **một tiết**, vị trí thứ 10. Theo TH tr. 103, 178 và 198, học sinh so sánh theo mục tiêu, dữ liệu, công nghệ, nguồn lực, rủi ro và hiệu quả dự kiến. Nhóm đề xuất và giải trình, đơn vị sử dụng quyết định. Không nên lấy việc huấn luyện thành công mô hình làm tiêu chí duy nhất.
+- HD tr. 2 có dòng phụ ghi “trung học cơ sở” trong khi tiêu đề và tiến trình tr. 9 dành cho THPT. Đối chiếu theo mã khối khi trích dẫn.
+- TH tr. 94 xác định cách chia bài là gợi ý. Khi thay đổi trình tự, cần kiểm tra lại độ bao phủ mã. Ghi chú này chưa đối chiếu độc lập văn bản pháp quy ngoài hai PDF.
