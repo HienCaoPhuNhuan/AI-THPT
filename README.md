@@ -63,3 +63,25 @@ Theo phương án gợi ý tại TH, bảng 9.1–9.4. Tên bài được rút g
 - Lớp 12 bài 6 là **một tiết**, vị trí thứ 10. Theo TH tr. 103, 178 và 198, học sinh so sánh theo mục tiêu, dữ liệu, công nghệ, nguồn lực, rủi ro và hiệu quả dự kiến. Nhóm đề xuất và giải trình, đơn vị sử dụng quyết định. Không nên lấy việc huấn luyện thành công mô hình làm tiêu chí duy nhất.
 - HD tr. 2 có dòng phụ ghi “trung học cơ sở” trong khi tiêu đề và tiến trình tr. 9 dành cho THPT. Đối chiếu theo mã khối khi trích dẫn.
 - TH tr. 94 xác định cách chia bài là gợi ý. Khi thay đổi trình tự, cần kiểm tra lại độ bao phủ mã. Ghi chú này chưa đối chiếu độc lập văn bản pháp quy ngoài hai PDF.
+
+## Phân công Tin học theo ảnh ngày 30/12/2026
+
+Ảnh chụp bảng lọc theo Tin học hiển thị 8 dòng, 12 tiết cộng cả ba khối và 10 mã. Mỗi khối có 4 tiết trong ảnh. Giữ riêng bảng này với phương án 12 tiết **mỗi khối** ở trên. Chưa có bảng đầy đủ của các tổ để xác nhận phần còn lại.
+
+| Khối | Bài và trọng tâm | Tiết trong ảnh | Mã trong ảnh | Minh chứng gợi ý trong ảnh (tóm tắt) |
+|---|---|---:|---|---|
+|10|4 · Prompt theo mục tiêu|2|10.C3.1, 10.C3.2|Tiêu chí prompt, các phiên bản trước và sau, nhật kí thử nghiệm và kiểm chứng|
+|10|7 · Từ mục tiêu đến cấu trúc|2|10.D1.1, 10.D2.1|Tuyên bố mục tiêu và nhiệm vụ, sơ đồ thành phần, bảng kiểm tính phù hợp|
+|11|5 · Prompt nâng cao và công nghệ AI (tô vàng)|1|11.C3.1|Bảng mô tả và lựa chọn công nghệ. Tin học trực tiếp dạy thực hành prompt nâng cao|
+|11|7 · Thiết kế tổng thể|1|11.D1.1|Mục tiêu, tiêu chí thành công, sơ đồ và giải thích quan hệ giữa các thành phần|
+|11|8 · Vận hành và liên kết|2|11.D2.1|Luồng dữ liệu, thuyết minh vai trò, phiếu phân tích tác động và điều chỉnh|
+|12|4 · Ý tưởng công cụ AI|2|12.C2.1|Phiếu nhu cầu, phác thảo, ma trận chọn ý tưởng kèm giải trình|
+|12|5 · Công cụ phát triển và đánh giá (tô vàng)|1|12.C3.1|Kế hoạch đánh giá kèm chỉ báo. Tin học chủ trì thực hành công cụ|
+|12|6 · Chọn phương án thiết kế và vận hành|1|12.D1.1|Mô tả phương án, ma trận so sánh, phiếu lựa chọn có giải trình|
+
+### Đối chiếu hai dòng tô vàng
+
+- **Lớp 11 bài 5** (TH tr. 100, HD tr. 292). Trong 2 tiết gợi ý, ảnh ghi 1 tiết cho 11.C3.1 về ràng buộc đầu ra và chia nhỏ nhiệm vụ. Bảng mô tả công nghệ trong cột minh chứng còn liên quan 11.C3.2, mã chưa xuất hiện trong ảnh. Để đánh giá riêng 11.C3.1, có thể lưu prompt trước và sau khi sửa, đánh dấu chỗ chia nhiệm vụ và quy định định dạng.
+- **Lớp 12 bài 5** (TH tr. 103, HD tr. 299). Trong 2 tiết gợi ý, ảnh ghi 1 tiết cho 12.C3.1 về công cụ thiết kế, huấn luyện và phát triển AI. Kế hoạch đánh giá kèm chỉ báo liên quan 12.C3.2, mã chưa xuất hiện trong ảnh. Có thể bổ sung bảng tên công cụ, công dụng và nhiệm vụ phù hợp để kiểm tra 12.C3.1.
+- **Phạm vi xác nhận**. TH tr. 106–107, bảng 9.5 gợi ý phân công, trong đó Tin học chủ trì và Toán có thể phối hợp ở bài 5 lớp 12. Chưa xác định tổ nào nhận tiết còn lại của từng bài. Không suy ra thiếu tiết từ ảnh đã lọc.
+- **Các ô còn trống** ở cả 8 dòng gồm vị trí và cách tích hợp, tên bài học môn phối hợp, tuần hoặc tiết dự kiến, giáo viên phụ trách. Chưa tự điền hoặc phân công.
