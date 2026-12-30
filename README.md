@@ -1,6 +1,10 @@
 # AI THPT
 
-Ghi chú rà soát ngày 30/12/2026 cho dự án **Tài liệu AI 3 khối**. Đã đối chiếu cấu trúc hai PDF và lập bảng tra cứu theo bài. Chưa chốt kế hoạch của trường, sản phẩm hay nền tảng triển khai.
+Ghi chú rà soát ngày 30/12/2026 cho dự án **Tài liệu AI 3 khối**. Đã đối chiếu cấu trúc hai PDF và lập bảng tra cứu theo bài. [Mở sách tương tác](https://ai-thpt-phu-nhuan.generousazure128.chatgpt.site) · Bản riêng tư cho chủ sở hữu. Mã nguồn trong [index.html](index.html) trên main, mở trực tiếp bằng trình duyệt. Bản triển khai cần đồng bộ lại sau khi sửa GitHub.
+
+## Phạm vi đã chốt
+
+Một website, ba mục lớp, tám bài theo bảng Tin học cuối trang. Mười mã là mục tiêu học tập, số tiết bên dưới chỉ để tra cứu nguồn. Mỗi bài có đường dẫn dạng `#lop-10/bai-4`, ví dụ, công cụ tương tác chạy tại máy, liên kết ngoài, tự kiểm tra và tải bài dạng văn bản. Bản nháp lưu trong trình duyệt, không gửi về giáo viên. Chưa mở truy cập công khai.
 
 ## Tra cứu hai nguồn
 
