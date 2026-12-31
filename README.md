@@ -4,6 +4,23 @@
 
 Ghi chú rà soát ngày 30/12/2026 cho dự án **Tài liệu AI 3 khối**. Đã đối chiếu cấu trúc hai PDF và lập bảng tra cứu theo bài. [Mở sách tương tác](https://hiencaophunhuan.github.io/AI-THPT/) · GitHub Pages Mã nguồn trong [index.html](index.html) trên main, mở trực tiếp bằng trình duyệt. GitHub Pages tự triển khai từ thư mục gốc của main. Phông Inter hỗ trợ tiếng Việt được nhúng trực tiếp trong HTML kèm giấy phép OFL.
 
+## Học từ một ví dụ
+
+Với học sinh lần đầu gặp AI, mở đúng bài và đọc từ trên xuống. Mỗi phần chính chỉ dùng một tình huống để giải thích. Sau ba bước có một câu hỏi thay đổi dữ kiện và một bài tự làm ngắn. Câu hỏi có phản hồi theo lựa chọn. Bài viết có gợi ý và lời giải để tự đối chiếu, không chấm tự động. Học sinh có thể tải riêng bài ngắn. Các mô phỏng, 16 bài tập tương tác, 8 nhiệm vụ thực tế, công cụ và chuyên đề đọc sâu nằm trong phần **Học thêm theo nhu cầu**.
+
+Khi học sinh chưa giải thích được, có thể quay về đúng dòng trong ví dụ bằng các câu hỏi sau.
+
+| Bài | Câu hỏi khi học sinh còn lúng túng | Bằng chứng học sinh đã hiểu |
+|---|---|---|
+| [10 · 4](https://hiencaophunhuan.github.io/AI-THPT/#lop-10/bai-4) | Từ nào trong tin của cô cho biết thư viện mở thứ Ba? | Nói được “chưa biết”, phân biệt lời nhắc với câu trả lời và tự sửa lời nhắc. |
+| [10 · 7](https://hiencaophunhuan.github.io/AI-THPT/#lop-10/bai-7) | Nếu không đổi ảnh, điều gì khiến máy phải chỉ sang ngăn khác? | Tách được dự đoán vật liệu khỏi bảng vị trí, kể được cách học từ ảnh có nhãn. |
+| [11 · 5](https://hiencaophunhuan.github.io/AI-THPT/#lop-11/bai-5) | Mốc 15 giờ thuộc về việc nào? | Tách việc rồi mới lập bảng, giải thích vì sao thứ Sáu có hai dòng. |
+| [11 · 7](https://hiencaophunhuan.github.io/AI-THPT/#lop-11/bai-7) | Hãy che cột điểm. Cuốn nào có thể mang về? | Chọn theo điều kiện mượn trước, giải thích vai trò của điểm và số bản. |
+| [11 · 8](https://hiencaophunhuan.github.io/AI-THPT/#lop-11/bai-8) | Ở dòng nào thông tin bắt đầu sai? | Phân biệt bản sao kho cũ và màn hình giữ kết quả cũ. Thử lại cả lúc trả sách. |
+| [12 · 4](https://hiencaophunhuan.github.io/AI-THPT/#lop-12/bai-4) | Bạn đã có ngày đúng nhưng quên, hay chưa biết ngày mới? | Chọn đúng công việc có thể cần AI và nêu người xác nhận. |
+| [12 · 5](https://hiencaophunhuan.github.io/AI-THPT/#lop-12/bai-5) | Cần dạy máy nhận vật hay làm nút chọn ảnh? | Chọn được công cụ cho từng việc, giải thích số ảnh thử và số lần đúng. |
+| [12 · 6](https://hiencaophunhuan.github.io/AI-THPT/#lop-12/bai-6) | Khi mất mạng, ảnh còn đến được nơi chạy mô hình không? | Xét mạng và bộ nhớ trước khi so số ảnh đúng, biết khi cả hai phương án chưa đạt. |
+
 ## Phạm vi đã chốt
 
 Một website, ba mục lớp, tám bài theo bảng Tin học cuối trang. Mười mã là mục tiêu học tập, số tiết bên dưới chỉ để tra cứu nguồn. Mỗi bài có đường dẫn dạng `#lop-10/bai-4`, ví dụ, công cụ tương tác chạy tại máy, liên kết ngoài, tự kiểm tra và tải bài dạng văn bản. Bản nháp lưu trong trình duyệt, không gửi về giáo viên. Website công khai, không cần đăng nhập.
@@ -93,11 +110,11 @@ Theo phương án gợi ý tại TH, bảng 9.1–9.4. Tên bài được rút g
 - **Các ô còn trống** ở cả 8 dòng gồm vị trí và cách tích hợp, tên bài học môn phối hợp, tuần hoặc tiết dự kiến, giáo viên phụ trách. Chưa tự điền hoặc phân công.
 
 
-## Đối chiếu bài tự học với Version 4
+## Đối chiếu phần đọc sâu với Version 4
 
 Bản 4 là nguồn kiến thức chính. Số mục, bảng, hình và trang bên dưới là vị trí trong bản gốc. Các tình huống, minh hoạ và dữ liệu mô phỏng được biên soạn cho học sinh. Mã và phạm vi đánh giá theo bảng phân công Tin học. Nội dung đọc sâu không bổ sung mã bắt buộc.
 
-|Lớp · Bài|Mục và trang|Tư liệu đối chiếu|Nội dung tự học|
+|Lớp · Bài|Mục và trang|Tư liệu đối chiếu|Chuyên đề đọc sâu|
 |---|---|---|---|
 |10 · 4|3.1.3 · tr. 72–76|Bảng 3.8–3.10 · Hình 3.3–3.4|Làm thế nào để AI giúp em tự học?|
 |10 · 7|6.1.1–6.1.2 · tr. 178–185|Bảng 6.2–6.7 · Hình 6.1–6.3|Thiết kế trạm phân loại rác trong sân trường|
