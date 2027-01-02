@@ -2,11 +2,55 @@
 
 [Hướng dẫn giáo viên · Sổ tay ứng dụng AI của RMIT và Cục Nhà giáo và Cán bộ quản lý giáo dục](SO-TAY-AI.md) — Tổng hợp 6 chương, cách tổ chức tự ôn, phương án ít thiết bị và minh chứng cho 8 bài.
 
-Ghi chú rà soát ngày 30/12/2026 cho dự án **Tài liệu AI 3 khối**. Đã đối chiếu cấu trúc hai PDF và lập bảng tra cứu theo bài. [Mở sách tương tác](https://hiencaophunhuan.github.io/AI-THPT/) · GitHub Pages Mã nguồn trong [index.html](index.html) trên main, mở trực tiếp bằng trình duyệt. GitHub Pages tự triển khai từ thư mục gốc của main. Phông Inter hỗ trợ tiếng Việt được nhúng trực tiếp trong HTML kèm giấy phép OFL.
+[Mở sách học sinh](https://hiencaophunhuan.github.io/AI-THPT/) · [Mở phiếu giáo viên](https://hiencaophunhuan.github.io/AI-THPT/#danh-gia)
+
+## Thực hành và nhận xét theo minh chứng
+
+Bản ngày 02/01/2027 giữ một website, ba lối vào và tám bài trên nhánh `main`. Mỗi bài có một tình huống giảng mẫu, một câu hỏi có phản hồi, một bài luyện có hướng dẫn và một nhiệm vụ riêng để đánh giá. Dùng liên kết bên dưới để giao thẳng phần thực hành sau khi học sinh đã đọc ví dụ.
+
+| Lớp · bài | Nhiệm vụ học sinh | Mã cần quan sát | Phiếu giáo viên |
+|---|---|---|---|
+| 10 · 4 | [Bản tin đổi sách, hai lượt đặt lời nhắc](https://hiencaophunhuan.github.io/AI-THPT/#lop-10/bai-4/thuc-hanh) | 10.C3.1, 10.C3.2 | [Nhận xét](https://hiencaophunhuan.github.io/AI-THPT/#danh-gia/10-4) |
+| 10 · 7 | [Sơ đồ học và sử dụng máy nhận diện dụng cụ](https://hiencaophunhuan.github.io/AI-THPT/#lop-10/bai-7/thuc-hanh) | 10.D1.1, 10.D2.1 | [Nhận xét](https://hiencaophunhuan.github.io/AI-THPT/#danh-gia/10-7) |
+| 11 · 5 | [Hai lời nhắc và lịch điều phối buổi diễn](https://hiencaophunhuan.github.io/AI-THPT/#lop-11/bai-5/thuc-hanh) | 11.C3.1 | [Nhận xét](https://hiencaophunhuan.github.io/AI-THPT/#danh-gia/11-5) |
+| 11 · 7 | [Thiết kế hệ thống gợi ý lớp trải nghiệm](https://hiencaophunhuan.github.io/AI-THPT/#lop-11/bai-7/thuc-hanh) | 11.D1.1 | [Nhận xét](https://hiencaophunhuan.github.io/AI-THPT/#danh-gia/11-7) |
+| 11 · 8 | [Nhật kí hai lỗi đăng kí và cách thử lại](https://hiencaophunhuan.github.io/AI-THPT/#lop-11/bai-8/thuc-hanh) | 11.D2.1 | [Nhận xét](https://hiencaophunhuan.github.io/AI-THPT/#danh-gia/11-8) |
+| 12 · 4 | [Hai ý tưởng công cụ và bảng chọn ưu tiên](https://hiencaophunhuan.github.io/AI-THPT/#lop-12/bai-4/thuc-hanh) | 12.C2.1 | [Nhận xét](https://hiencaophunhuan.github.io/AI-THPT/#danh-gia/12-4) |
+| 12 · 5 | [Bảng chọn công cụ và biên bản phân loại](https://hiencaophunhuan.github.io/AI-THPT/#lop-12/bai-5/thuc-hanh) | 12.C3.1 | [Nhận xét](https://hiencaophunhuan.github.io/AI-THPT/#danh-gia/12-5) |
+| 12 · 6 | [Ma trận phương án cho hai điểm thu gom](https://hiencaophunhuan.github.io/AI-THPT/#lop-12/bai-6/thuc-hanh) | 12.D1.1 | [Nhận xét](https://hiencaophunhuan.github.io/AI-THPT/#danh-gia/12-6) |
+
+### Tổ chức trên lớp
+
+1. Học sinh dự đoán trước khi mở công cụ. Khi dùng chung thiết bị, từng em vẫn ghi lựa chọn ban đầu của mình. Không chia sẻ mật khẩu.
+2. Lớp 10 và 11 dùng Gemini với tài khoản do trường quản lí. Kiểm tra tài khoản trước khi gửi. Nếu dịch vụ chưa mở, báo giáo viên và dùng dữ liệu mẫu để luyện. Với 10.C3.2, cần bổ sung lượt đặt lời nhắc thực tế, có thể quan sát khi các em thao tác theo lượt.
+3. Lớp 12 chọn công cụ theo nhiệm vụ và quyền sử dụng. Không bắt buộc đăng kí thêm hoặc trả phí. Học sinh 17 tuổi vẫn phải đáp ứng điều kiện riêng của dịch vụ. Với ChatGPT cá nhân, học sinh dưới 18 tuổi cần được cha mẹ hoặc người giám hộ cho phép. Tham khảo [Google Workspace for Education](https://support.google.com/edu/classroom/answer/11081157?p=under_18_access) và [điều khoản OpenAI](https://openai.com/vi-VN/policies/row-terms-of-use/).
+4. Chỉ nhập dữ liệu giả định. Trang học không đăng nhập hay gửi lời nhắc thay học sinh. Các em tự dán nội dung vào công cụ, ghi trích đoạn cần kiểm và tự giải thích quyết định. Không thu toàn bộ lịch sử trò chuyện hay ảnh chụp tài khoản.
+5. Học sinh hoàn thiện sản phẩm, đóng AI, trả lời khi tình huống thay đổi và tải phiếu .txt để nộp qua kênh của lớp. Dùng mã cá nhân do giáo viên quy ước. Có thể trình bày trực tiếp và bổ sung ghi nhận của giáo viên. Nếu dùng máy chung, tải bài rồi xoá bản nháp.
+6. Giáo viên chọn bài, mở một hoặc nhiều tệp .txt của bài đó, nhận xét từng mã rồi tải bảng CSV trước khi tải lại hoặc đóng thẻ. Với bài giấy, dùng phiếu trống. Phần giáo viên công khai, mỗi thẻ chỉ giữ những tệp do người dùng tự chọn tại máy. Không có hộp thư nhận bài hay cơ sở dữ liệu lớp trên web.
+
+### Cách dùng ba mức
+
+| Ghi nhận | Dấu hiệu cần quan sát |
+|---|---|
+| Đạt | Học sinh thực hiện đúng yêu cầu cốt lõi của mã trong tình huống cụ thể. |
+| Hiểu | Đã đạt và giải thích được quyết định bằng dữ kiện trong nguồn, sơ đồ hoặc kết quả thử. |
+| Tốt | Đã hiểu và tự điều chỉnh khi thay điều kiện, chỉ ra cách kiểm tra lựa chọn mới. |
+
+Chọn mức cao nhất đã đủ căn cứ ở **từng mã**. “Cần bổ sung minh chứng” là trạng thái để tiếp tục hỗ trợ. Khi sản phẩm và lời giải thích không khớp, đổi một dữ kiện rồi nghe học sinh giải thích. Không suy ra gian lận từ văn phong. Ví dụ trong bài 10.4, một học sinh có thể mô tả được các yêu cầu của prompt ở mức Hiểu nhưng cần thêm lượt thử thật để xác nhận 10.C3.2. Không lấy trung bình hai mã.
+
+Thang này dùng phản hồi trong bộ bài, không phải thang xếp loại chính thức. Căn cứ biên soạn gồm Version 4 mục 7.3, bảng 7.23–7.24, các trang tập huấn trong bảng cuối và Sổ tay RMIT mục 3.8, tr. 75–76. Các tình huống và số liệu minh hoạ do nhóm biên soạn. 11.C3.1 tập trung vào kĩ thuật lời nhắc. 12.C3.1 tập trung vào công dụng của công cụ. Việc huấn luyện mô hình ảnh, viết mã và lập kế hoạch đánh giá chi tiết dùng để mở rộng.
+
+### Tệp và kiểm tra
+
+Giữ [index.html](index.html), [nhiem-vu.js](nhiem-vu.js), [thuc-hanh.js](thuc-hanh.js) và [thuc-hanh.css](thuc-hanh.css) trong cùng thư mục. GitHub Pages phục vụ từ thư mục gốc của `main`. Phông Inter hỗ trợ tiếng Việt được nhúng trong HTML kèm giấy phép OFL.
+
+Chạy [kiểm thử phiếu](tests/phieu.cjs) với Node.js và jsdom 26 trong bản sao của kho. Có thể cài phụ thuộc thử bằng `npm install --no-save --ignore-scripts jsdom@26`, sau đó chạy `node tests/phieu.cjs`. Trang học không cần cài gói này. Kiểm thử dùng dữ liệu giả lập, không đăng nhập AI.
+
+Nguồn tra cứu công cụ gồm [Teachable Machine](https://teachablemachine.withgoogle.com/), [MIT App Inventor](https://appinventor.mit.edu/about-us), [ml5.js](https://ml5js.org/) và [TensorFlow.js](https://www.tensorflow.org/js).
 
 ## Học từ một ví dụ
 
-Với học sinh lần đầu gặp AI, mở đúng bài và đọc từ trên xuống. Mỗi phần chính chỉ dùng một tình huống để giải thích. Sau ba bước có một câu hỏi thay đổi dữ kiện và một bài tự làm ngắn. Câu hỏi có phản hồi theo lựa chọn. Bài viết có gợi ý và lời giải để tự đối chiếu, không chấm tự động. Học sinh có thể tải riêng bài ngắn. Các mô phỏng, 16 bài tập tương tác, 8 nhiệm vụ thực tế, công cụ và chuyên đề đọc sâu nằm trong phần **Học thêm theo nhu cầu**.
+Với học sinh lần đầu gặp AI, mở bài và đọc từ trên xuống. Sau ví dụ là phần giải thích cách áp dụng, câu hỏi phản hồi và phiếu thực hành bốn bước. Các mô phỏng, 16 bài tập tương tác, 8 nhiệm vụ thực tế và chuyên đề đọc sâu vẫn nằm trong **Học thêm theo nhu cầu**.
 
 Khi học sinh chưa giải thích được, có thể quay về đúng dòng trong ví dụ bằng các câu hỏi sau.
 

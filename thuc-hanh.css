@@ -1,0 +1,114 @@
+/* Mở rộng bố cục sách và giữ cùng phông Inter tiếng Việt. */
+.access,.gradeTag,.teacherLink,.productLine{font-size:15px;line-height:1.6}
+.gradeTag,.productLine{color:#135947;font-weight:bold;display:block}
+.gradeTag{margin:0 0 16px}
+.productLine{margin-top:7px}
+.book .intro .taskGoal{font-size:18px;line-height:1.6;margin-bottom:18px}
+.access{padding:14px 16px;border-left:4px solid #71a99a;color:#284941;background:#e9f1ea;max-width:770px;margin:17px 0 0}
+.teacherLink{display:block;padding:16px 0;margin-top:24px;font-weight:bold;color:#185d4d;text-decoration:underline;text-underline-offset:4px}
+.bridge{margin:24px 0;padding:4px 0;border-top:1px solid #b1c9bd}
+.bridge dl{background:white;border-radius:15px;border:1px solid #cad9cf;padding:0 20px;font-size:17px}
+.bridge dl div{display:grid;grid-template-columns:1fr 2.2fr;gap:18px;padding:15px 0}
+.bridge dl div+div{border-top:1px solid #d7dfda}
+.bridge dt,.bridge h3,.entry b{color:#114c3d;font-weight:bold}.bridge dd{margin:0}
+.book .myturn{margin-top:20px}
+.book .myturn[open] summary{padding-bottom:10px}
+.workshop,.marking{overflow-wrap:anywhere}
+.workshop [hidden],.marking [hidden]{display:none!important}
+#missionStart{scroll-margin-top:22px}
+.book .workshop{margin:46px 0 38px;border-top:3px solid #13473c;padding-top:24px}
+.book .workshop h2,.book .marking h2,.book .teacherFiles h2{font-size:clamp(25px,3.9vw,34px);margin:8px 0 14px}
+.workshop small{margin-bottom:6px}.book .workshop .deliver{line-height:1.55}
+.stageRail{display:grid;grid-template-columns:repeat(4,1fr);gap:6px;margin:22px 0 12px;scroll-margin-top:14px}
+.stageRail button{display:flex;align-items:center;gap:8px;font-size:15px;line-height:1.35;text-align:left;padding:12px 8px;margin:0;border-radius:12px;min-height:56px}
+.stageRail button span{display:grid;flex:none;width:25px;height:25px;place-items:center;border-radius:50%;background:#e4eee3;color:#114c3d}
+.stageRail button[aria-pressed=true],.primary{background:#154d41;color:white;border-color:#154d41}
+.stageRail button[aria-pressed=true] span{color:#114c3d;background:#d1f6a6}
+.primary:hover,.stageRail button[aria-pressed=true]:hover,.gotoTools a:hover,#briefSave:hover{background:#196757;color:white}
+.givenTask,.reminder,.handover,.teacherFiles,.turn,.measure{border-radius:16px;padding:20px 22px;margin:16px 0}
+.givenTask{background:#e7eff9;border:1px solid #c5d6eb}
+.givenTask small{color:#295085}.givenTask p,.reminder p,.handover p,.turn p,.measure p{margin:6px 0 0}
+.book .givenTask p,.book .stage p,.marking p{line-height:1.65}
+.givenTask .chartPaper,.measure .chartPaper{margin:14px 0 0}
+.book .workshop h3{margin:26px 0 12px;font-size:clamp(21px,3vw,25px)}
+.workshop h3:focus{outline:none}.workshop h4{margin:15px 0 8px}
+.entry{margin:15px 0 5px;line-height:1.55}
+.support{display:block;font-weight:400;font-size:16px;color:#425d54;margin-top:5px;line-height:1.6}
+.workshop textarea,.marking textarea{resize:vertical;min-height:72px;line-height:1.6;padding:12px 14px;margin:10px 0 14px}
+.book .workshop textarea:focus,.book .marking textarea:focus{border-color:#195c4b}
+.stage .safeUse,.stage .solo,.marking .teacherFiles p{font-size:15px;color:#415950}
+.gotoTools,.moveStage,.draftLine{display:flex;align-items:center;gap:8px;flex-wrap:wrap}
+.gotoTools a{color:#fff;background:#135044;border-radius:10px;font-size:15px;padding:10px 14px;text-decoration:none;font-weight:bold}
+.gotoTools a:focus-visible{outline:3px solid #316d5f;outline-offset:4px}
+.stage .muted{margin-top:10px}
+.book .turn,.measure,.teacherFiles{background:#fff;border:1px solid #c6d4cb}
+.offline,.sampleMode,.solo,#caution:not(:empty){background:#ffefda;color:#693514;border-radius:12px;padding:12px 16px;font-size:16px;margin:14px 0}
+.reminder{background:#e6f0e4;font-size:16px}
+.book .reminder b,.book .handover b{color:#114c3d}
+.book .moveStage{display:flex;justify-content:space-between;margin:18px 0}
+#nextStep{margin-left:auto;margin-right:0}
+#eraseWork,.teacherFiles button{font-size:14px;font-weight:normal;padding:6px 10px}
+.draftLine{font-size:14px;justify-content:space-between;line-height:1.5;color:#4b5f55}
+.draftLine span{flex:1 1 220px}
+.ruler{height:38px;position:relative;border-bottom:2px solid #478c72;margin:0 0 14px;background:linear-gradient(90deg,#cbefbc 0%,#cbefbc 34%,#e9edfa 34%,#e9edfa 100%);border-radius:6px}
+.ruler span{position:absolute;bottom:0;line-height:32px;border-left:1px solid #427769;font-size:13px;padding-left:1px}
+.workshop .recap div,.studentWork,.workshop pre{white-space:pre-wrap;font:16px/1.65 InterVN,Arial,sans-serif;overflow-wrap:anywhere;max-height:420px;overflow-y:auto;margin:14px 0 0}
+.studentWork,.recap div{background:#f5f8f4;border-radius:8px;padding:16px}
+.writingGrid textarea{width:100%;font:16px/1.45 InterVN,Arial;margin:0;min-height:95px;padding:8px}
+.book .writingGrid table{background:#e5eee7;border-radius:12px;overflow:hidden}
+.book .writingGrid th,.book .writingGrid td{padding:9px 7px}
+.book .writingGrid td:first-child{font-weight:400}
+.book .writingGrid th{font-size:15px}
+.handover{background:#e9f1e5;border:1px solid #ccdfc8}
+#missing,#exportStatus,#fileStatus,#markedTotal{font-size:15px;color:#315446;line-height:1.6;margin:10px 0}
+#result{margin-bottom:10px;font-weight:bold}
+.criteria{border:0;padding:0;min-inline-size:0;margin:22px 0 8px}
+.criteria legend{font-weight:bold;padding:0;color:#124638;line-height:1.4}
+.criteria .muted{margin:6px 0 14px}
+.level,.need{display:flex;align-items:baseline;gap:10px;margin:6px 0;padding:14px;font-size:16px;line-height:1.52;background:#eff3f9;border:1px solid transparent;border-radius:10px}
+.level b,.levelKey b{display:block;min-width:46px;color:#154f47}
+.level1,.levelKey>div:nth-child(2){background:#fdf1de}
+.level2,.levelKey>div:nth-child(3){background:#e4f3df}
+.marking .level,.need{cursor:pointer}
+.level:has(:checked),.need:has(:checked){border-color:#167154;box-shadow:0 0 0 1px #167154}
+.marking input[type=radio]{display:inline-block;flex:none;height:18px;width:18px;accent-color:#135044;margin:0;align-self:flex-start;transform:translateY(3px)}
+.need{background:white;border-color:#d5ded8}
+.scaleIntro{color:#415950;font-size:16px;margin:13px 0}
+.levelKey{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;font-size:16px;line-height:1.45;margin-bottom:20px}
+.levelKey>div{background:#eff3f9;border-radius:12px;padding:17px}
+.levelKey b{margin-bottom:6px;font-size:18px}
+.marking input[type=file]{font-size:15px;line-height:1.4}
+.marking #marks{margin-top:22px}.marking #marks fieldset{margin:32px 0}
+.marking .row b{white-space:nowrap}
+#markedTotal{display:inline-block;margin-left:6px}
+@media(max-width:620px){
+.bridge dl div,.levelKey{grid-template-columns:1fr;gap:4px}
+.bridge dl{padding:0 14px}
+.book .workshop details,.givenTask,.reminder,.handover,.teacherFiles,.turn,.measure{padding:14px}
+.stageRail{grid-template-columns:repeat(2,1fr)}
+.stageRail button{min-height:46px;padding:8px;font-size:14px}
+.book .writingGrid td textarea{min-height:63px}
+.writingGrid td:first-child:before{content:attr(data-col);font-size:16px;color:#39695b;font-weight:bold}
+.writingGrid tr{border-bottom:1px solid #bacdc1}
+.level{gap:7px;padding:12px;font-size:15px;flex-wrap:wrap}
+.level span{width:100%}
+.levelKey b{font-size:16px}
+.moveStage button{font-size:14px;padding:11px 10px}
+.book .workshop .givenTask td,.book .workshop .givenTask th{font-size:14px}
+.book .marking .row,.row{align-items:flex-start}
+.workshop .draftLine{font-size:14px}
+}
+@media print{
+ body.printPortfolio>*:not(#printOnly){display:none!important}
+ body.printPortfolio{background:#fff}
+ #printOnly{white-space:pre-wrap;font:12pt/1.5 InterVN,Arial;overflow-wrap:anywhere;color:#111}
+ .stageRail,.moveStage,.draftLine,.teacherLink,.gotoTools,.workshop button{display:none!important}
+}
+.book .writingGrid th[scope=row]{background:#e9f1e8;color:#19483f;vertical-align:top}
+.writingGrid th span{display:block;font:14px/1.45 InterVN,Arial;margin-top:6px}
+@media(max-width:620px){
+ .book .writingGrid th[scope=row]{display:block;border-radius:8px;padding:10px}
+ .book .writingGrid th[scope=row] span{font-size:15px}
+ .book .writingGrid td{font-size:16px}
+ .book .workshop select{font-size:16px;white-space:normal}
+}
